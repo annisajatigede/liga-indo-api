@@ -2,12 +2,12 @@
   {
     "pos": "1",
     "klub": "PERSIJA JAKARTA",
-    "m": "9",
+    "m": "10",
     "mg": "7",
-    "s": "0",
+    "s": "1",
     "k": "2",
     "sg": "11",
-    "poin": "21"
+    "poin": "22"
   },
   {
     "pos": "2",
@@ -61,6 +61,36 @@
   },
   {
     "pos": "7",
+    "klub": "BHAYANGKARA LAMPUNG FC",
+    "m": "10",
+    "mg": "3",
+    "s": "6",
+    "k": "1",
+    "sg": "2",
+    "poin": "15"
+  },
+  {
+    "pos": "8",
+    "klub": "JAVA UNITED FC",
+    "m": "10",
+    "mg": "4",
+    "s": "4",
+    "k": "2",
+    "sg": "3",
+    "poin": "14"
+  },
+  {
+    "pos": "9",
+    "klub": "PERSEBAYA SURABAYA",
+    "m": "10",
+    "mg": "3",
+    "s": "5",
+    "k": "2",
+    "sg": "2",
+    "poin": "14"
+  },
+  {
+    "pos": "10",
     "klub": "GARUDAYAKSA FC",
     "m": "10",
     "mg": "4",
@@ -68,36 +98,6 @@
     "k": "4",
     "sg": "-3",
     "poin": "14"
-  },
-  {
-    "pos": "8",
-    "klub": "JAVA UNITED FC",
-    "m": "9",
-    "mg": "4",
-    "s": "3",
-    "k": "2",
-    "sg": "3",
-    "poin": "13"
-  },
-  {
-    "pos": "9",
-    "klub": "PERSEBAYA SURABAYA",
-    "m": "9",
-    "mg": "3",
-    "s": "4",
-    "k": "2",
-    "sg": "2",
-    "poin": "13"
-  },
-  {
-    "pos": "10",
-    "klub": "BHAYANGKARA LAMPUNG FC",
-    "m": "9",
-    "mg": "2",
-    "s": "6",
-    "k": "1",
-    "sg": "1",
-    "poin": "12"
   },
   {
     "pos": "11",
@@ -111,6 +111,26 @@
   },
   {
     "pos": "12",
+    "klub": "PSM MAKASSAR",
+    "m": "10",
+    "mg": "2",
+    "s": "5",
+    "k": "3",
+    "sg": "-4",
+    "poin": "11"
+  },
+  {
+    "pos": "13",
+    "klub": "PERSIK KEDIRI",
+    "m": "10",
+    "mg": "3",
+    "s": "2",
+    "k": "5",
+    "sg": "-5",
+    "poin": "11"
+  },
+  {
+    "pos": "14",
     "klub": "BORNEO FC SAMARINDA",
     "m": "8",
     "mg": "3",
@@ -120,27 +140,17 @@
     "poin": "10"
   },
   {
-    "pos": "13",
-    "klub": "PSM MAKASSAR",
-    "m": "9",
-    "mg": "2",
-    "s": "4",
-    "k": "3",
-    "sg": "-4",
-    "poin": "10"
-  },
-  {
-    "pos": "14",
-    "klub": "PERSIK KEDIRI",
-    "m": "9",
-    "mg": "3",
-    "s": "1",
-    "k": "5",
-    "sg": "-5",
-    "poin": "10"
-  },
-  {
     "pos": "15",
+    "klub": "PSIM YOGYAKARTA",
+    "m": "10",
+    "mg": "1",
+    "s": "3",
+    "k": "6",
+    "sg": "-8",
+    "poin": "6"
+  },
+  {
+    "pos": "16",
     "klub": "ISENMULANG KALTENG FC",
     "m": "9",
     "mg": "2",
@@ -150,7 +160,7 @@
     "poin": "6"
   },
   {
-    "pos": "16",
+    "pos": "17",
     "klub": "PSS SLEMAN",
     "m": "10",
     "mg": "1",
@@ -160,23 +170,13 @@
     "poin": "5"
   },
   {
-    "pos": "17",
-    "klub": "PSIM YOGYAKARTA",
-    "m": "9",
-    "mg": "1",
-    "s": "2",
-    "k": "6",
-    "sg": "-8",
-    "poin": "5"
-  },
-  {
     "pos": "18",
     "klub": "PERSIJAP JEPARA",
-    "m": "9",
+    "m": "10",
     "mg": "0",
     "s": "2",
-    "k": "7",
-    "sg": "-13",
+    "k": "8",
+    "sg": "-14",
     "poin": "2"
   }
 ]
