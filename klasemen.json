@@ -22,15 +22,25 @@
   {
     "pos": "3",
     "klub": "BALI UNITED FC",
-    "m": "9",
+    "m": "10",
     "mg": "6",
     "s": "1",
-    "k": "2",
-    "sg": "17",
+    "k": "3",
+    "sg": "16",
     "poin": "19"
   },
   {
     "pos": "4",
+    "klub": "PERSIB BANDUNG",
+    "m": "10",
+    "mg": "6",
+    "s": "1",
+    "k": "3",
+    "sg": "7",
+    "poin": "19"
+  },
+  {
+    "pos": "5",
     "klub": "MADURA UNITED FC",
     "m": "10",
     "mg": "6",
@@ -40,7 +50,7 @@
     "poin": "19"
   },
   {
-    "pos": "5",
+    "pos": "6",
     "klub": "PERSITA",
     "m": "9",
     "mg": "5",
@@ -48,16 +58,6 @@
     "k": "1",
     "sg": "7",
     "poin": "18"
-  },
-  {
-    "pos": "6",
-    "klub": "PERSIB BANDUNG",
-    "m": "9",
-    "mg": "5",
-    "s": "1",
-    "k": "3",
-    "sg": "6",
-    "poin": "16"
   },
   {
     "pos": "7",
@@ -111,6 +111,16 @@
   },
   {
     "pos": "12",
+    "klub": "BORNEO FC SAMARINDA",
+    "m": "9",
+    "mg": "3",
+    "s": "2",
+    "k": "4",
+    "sg": "-2",
+    "poin": "11"
+  },
+  {
+    "pos": "13",
     "klub": "PSM MAKASSAR",
     "m": "10",
     "mg": "2",
@@ -120,7 +130,7 @@
     "poin": "11"
   },
   {
-    "pos": "13",
+    "pos": "14",
     "klub": "PERSIK KEDIRI",
     "m": "10",
     "mg": "3",
@@ -130,33 +140,23 @@
     "poin": "11"
   },
   {
-    "pos": "14",
-    "klub": "BORNEO FC SAMARINDA",
-    "m": "8",
-    "mg": "3",
-    "s": "1",
-    "k": "4",
-    "sg": "-2",
-    "poin": "10"
+    "pos": "15",
+    "klub": "ISENMULANG KALTENG FC",
+    "m": "10",
+    "mg": "2",
+    "s": "3",
+    "k": "5",
+    "sg": "-12",
+    "poin": "7"
   },
   {
-    "pos": "15",
+    "pos": "16",
     "klub": "PSIM YOGYAKARTA",
     "m": "10",
     "mg": "1",
     "s": "3",
     "k": "6",
     "sg": "-8",
-    "poin": "6"
-  },
-  {
-    "pos": "16",
-    "klub": "ISENMULANG KALTENG FC",
-    "m": "9",
-    "mg": "2",
-    "s": "2",
-    "k": "5",
-    "sg": "-12",
     "poin": "6"
   },
   {
