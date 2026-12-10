@@ -1,6 +1,16 @@
 [
   {
     "pos": "1",
+    "klub": "DEWA UNITED BANTEN FC",
+    "m": "13",
+    "mg": "8",
+    "s": "3",
+    "k": "2",
+    "sg": "9",
+    "poin": "27"
+  },
+  {
+    "pos": "2",
     "klub": "PERSIJA JAKARTA",
     "m": "13",
     "mg": "8",
@@ -10,7 +20,7 @@
     "poin": "26"
   },
   {
-    "pos": "2",
+    "pos": "3",
     "klub": "PERSITA",
     "m": "12",
     "mg": "7",
@@ -20,23 +30,13 @@
     "poin": "24"
   },
   {
-    "pos": "3",
+    "pos": "4",
     "klub": "MADURA UNITED FC",
     "m": "13",
     "mg": "7",
     "s": "3",
     "k": "3",
     "sg": "7",
-    "poin": "24"
-  },
-  {
-    "pos": "4",
-    "klub": "DEWA UNITED BANTEN FC",
-    "m": "12",
-    "mg": "7",
-    "s": "3",
-    "k": "2",
-    "sg": "6",
     "poin": "24"
   },
   {
@@ -71,6 +71,16 @@
   },
   {
     "pos": "8",
+    "klub": "BHAYANGKARA LAMPUNG FC",
+    "m": "13",
+    "mg": "4",
+    "s": "7",
+    "k": "2",
+    "sg": "0",
+    "poin": "19"
+  },
+  {
+    "pos": "9",
     "klub": "AREMA FC",
     "m": "13",
     "mg": "5",
@@ -80,7 +90,7 @@
     "poin": "18"
   },
   {
-    "pos": "9",
+    "pos": "10",
     "klub": "BORNEO FC SAMARINDA",
     "m": "12",
     "mg": "5",
@@ -88,16 +98,6 @@
     "k": "5",
     "sg": "0",
     "poin": "17"
-  },
-  {
-    "pos": "10",
-    "klub": "BHAYANGKARA LAMPUNG FC",
-    "m": "12",
-    "mg": "3",
-    "s": "7",
-    "k": "2",
-    "sg": "-2",
-    "poin": "16"
   },
   {
     "pos": "11",
@@ -112,11 +112,11 @@
   {
     "pos": "12",
     "klub": "PERSEBAYA SURABAYA",
-    "m": "12",
+    "m": "13",
     "mg": "3",
     "s": "5",
-    "k": "4",
-    "sg": "-1",
+    "k": "5",
+    "sg": "-4",
     "poin": "14"
   },
   {
@@ -132,11 +132,11 @@
   {
     "pos": "14",
     "klub": "GARUDAYAKSA FC",
-    "m": "12",
+    "m": "13",
     "mg": "4",
     "s": "2",
-    "k": "6",
-    "sg": "-9",
+    "k": "7",
+    "sg": "-11",
     "poin": "14"
   },
   {
