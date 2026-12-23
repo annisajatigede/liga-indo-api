@@ -22,22 +22,22 @@
   {
     "pos": "3",
     "klub": "PERSITA",
-    "m": "15",
+    "m": "16",
     "mg": "9",
-    "s": "4",
+    "s": "5",
     "k": "2",
     "sg": "12",
-    "poin": "31"
+    "poin": "32"
   },
   {
     "pos": "4",
     "klub": "PERSIB BANDUNG",
-    "m": "14",
+    "m": "15",
     "mg": "9",
-    "s": "1",
+    "s": "2",
     "k": "4",
     "sg": "13",
-    "poin": "28"
+    "poin": "29"
   },
   {
     "pos": "5",
@@ -52,30 +52,30 @@
   {
     "pos": "6",
     "klub": "MADURA UNITED FC",
-    "m": "15",
+    "m": "16",
     "mg": "7",
-    "s": "3",
+    "s": "4",
     "k": "5",
     "sg": "5",
-    "poin": "24"
+    "poin": "25"
   },
   {
     "pos": "7",
+    "klub": "BHAYANGKARA LAMPUNG FC",
+    "m": "16",
+    "mg": "5",
+    "s": "9",
+    "k": "2",
+    "sg": "1",
+    "poin": "24"
+  },
+  {
+    "pos": "8",
     "klub": "PERSIK KEDIRI",
     "m": "16",
     "mg": "7",
     "s": "2",
     "k": "7",
-    "sg": "1",
-    "poin": "23"
-  },
-  {
-    "pos": "8",
-    "klub": "BHAYANGKARA LAMPUNG FC",
-    "m": "15",
-    "mg": "5",
-    "s": "8",
-    "k": "2",
     "sg": "1",
     "poin": "23"
   },
